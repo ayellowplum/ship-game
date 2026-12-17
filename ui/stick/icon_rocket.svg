@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32"><g transform="scale(1.4545454545454546)"><g transform="translate(5 5)">
+<rect x="-1.5" y="13" width="3" height="3" rx="1" fill="#3fe9e0"/>
+<path d="M-3 14V11L-1.5 9H1.5L3 11V14H1.5L1 13H-1L-1.5 14z" fill="#1d202a"/>
+<rect x="-2" y="4" width="4" height="9" rx="1" fill="#353b4c"/>
+<path d="M-2 5V4Q-2 0 0 -1Q2 0 2 4V5z" fill="#f7802f"/>
+<rect x="-2" y="5" width="4" height="1" fill="#9c4112"/></g><g transform="translate(11 2)">
+<rect x="-1.5" y="13" width="3" height="3" rx="1" fill="#3fe9e0"/>
+<path d="M-3 14V11L-1.5 9H1.5L3 11V14H1.5L1 13H-1L-1.5 14z" fill="#1d202a"/>
+<rect x="-2" y="4" width="4" height="9" rx="1" fill="#353b4c"/>
+<path d="M-2 5V4Q-2 0 0 -1Q2 0 2 4V5z" fill="#f7802f"/>
+<rect x="-2" y="5" width="4" height="1" fill="#9c4112"/></g><g transform="translate(17 5)">
+<rect x="-1.5" y="13" width="3" height="3" rx="1" fill="#3fe9e0"/>
+<path d="M-3 14V11L-1.5 9H1.5L3 11V14H1.5L1 13H-1L-1.5 14z" fill="#1d202a"/>
+<rect x="-2" y="4" width="4" height="9" rx="1" fill="#353b4c"/>
+<path d="M-2 5V4Q-2 0 0 -1Q2 0 2 4V5z" fill="#f7802f"/>
+<rect x="-2" y="5" width="4" height="1" fill="#9c4112"/></g></g></svg>
