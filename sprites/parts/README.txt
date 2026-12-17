@@ -1,6 +1,6 @@
 Drop part art here as <type>_<team>.png and it replaces the placeholder block, no code changes.
 
-type: core, frame, armour, thruster, autocannon, railgun, flak, rocket
+type: core, frame, armour, thruster, side_jet, autocannon, railgun, flak, rocket
 team: you, foe        e.g. railgun_you.png, armour_foe.png
 
 - Top-down, facing UP (the top of the image is the part's front). The game rotates it.
