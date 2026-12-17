@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96"><rect x="33" y="40" width="30" height="30" rx="10" fill="#090b12" opacity=".55"/><rect x="33" y="37" width="30" height="30" rx="10" fill="#a48f7b"/><rect x="33" y="33" width="30" height="30" rx="10" fill="#f1e6d6"/><rect x="41" y="35.5" width="14" height="2" rx="1" fill="#fffaf0"/><g transform="translate(37 37) scale(0.6875)"><g transform="scale(1.4545454545454546)"><g transform="translate(5 5)">
-<rect x="-1.5" y="13" width="3" height="3" rx="1" fill="#3fe9e0"/>
-<path d="M-3 14V11L-1.5 9H1.5L3 11V14H1.5L1 13H-1L-1.5 14z" fill="#1d202a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96"><rect x="33" y="40" width="30" height="30" rx="10" fill="#090b12" opacity=".55"/><rect x="33" y="37" width="30" height="30" rx="10" fill="#a48f7b"/><rect x="33" y="33" width="30" height="30" rx="10" fill="#f1e6d6"/><rect x="41" y="35.5" width="14" height="2" rx="1" fill="#fffaf0"/><g transform="translate(37 37) scale(1)"><g transform="translate(5 5)">
+<rect x="-1" y="13" width="2" height="3" rx="1" fill="#3fe9e0"/>
+<path d="M-3 14V11L-2 9H2L3 11V14H2L1 13H-1L-2 14z" fill="#1d202a"/>
 <rect x="-2" y="4" width="4" height="9" rx="1" fill="#353b4c"/>
 <path d="M-2 5V4Q-2 0 0 -1Q2 0 2 4V5z" fill="#f7802f"/>
-<rect x="-2" y="5" width="4" height="1" fill="#9c4112"/></g><g transform="translate(11 2)">
-<rect x="-1.5" y="13" width="3" height="3" rx="1" fill="#3fe9e0"/>
-<path d="M-3 14V11L-1.5 9H1.5L3 11V14H1.5L1 13H-1L-1.5 14z" fill="#1d202a"/>
+<rect x="-2" y="5" width="4" height="1" fill="#9c4112"/>
+<rect x="-1" y="7" width="1" height="4" fill="#4b5269"/></g><g transform="translate(11 2)">
+<rect x="-1" y="13" width="2" height="3" rx="1" fill="#3fe9e0"/>
+<path d="M-3 14V11L-2 9H2L3 11V14H2L1 13H-1L-2 14z" fill="#1d202a"/>
 <rect x="-2" y="4" width="4" height="9" rx="1" fill="#353b4c"/>
 <path d="M-2 5V4Q-2 0 0 -1Q2 0 2 4V5z" fill="#f7802f"/>
-<rect x="-2" y="5" width="4" height="1" fill="#9c4112"/></g><g transform="translate(17 5)">
-<rect x="-1.5" y="13" width="3" height="3" rx="1" fill="#3fe9e0"/>
-<path d="M-3 14V11L-1.5 9H1.5L3 11V14H1.5L1 13H-1L-1.5 14z" fill="#1d202a"/>
+<rect x="-2" y="5" width="4" height="1" fill="#9c4112"/>
+<rect x="-1" y="7" width="1" height="4" fill="#4b5269"/></g><g transform="translate(17 5)">
+<rect x="-1" y="13" width="2" height="3" rx="1" fill="#3fe9e0"/>
+<path d="M-3 14V11L-2 9H2L3 11V14H2L1 13H-1L-2 14z" fill="#1d202a"/>
 <rect x="-2" y="4" width="4" height="9" rx="1" fill="#353b4c"/>
 <path d="M-2 5V4Q-2 0 0 -1Q2 0 2 4V5z" fill="#f7802f"/>
-<rect x="-2" y="5" width="4" height="1" fill="#9c4112"/></g></g></g></svg>
+<rect x="-2" y="5" width="4" height="1" fill="#9c4112"/>
+<rect x="-1" y="7" width="1" height="4" fill="#4b5269"/></g></g></svg>
