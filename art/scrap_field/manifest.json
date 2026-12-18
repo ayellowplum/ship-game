@@ -1,0 +1,126 @@
+[
+ {
+  "name": "deck_plain",
+  "file": "deck_plain.png",
+  "frameW": 1266,
+  "frameH": 713,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   0,
+   0
+  ],
+  "pos": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "arena_painted_TEMP",
+  "file": "arena_painted_TEMP.png",
+  "frameW": 1266,
+  "frameH": 713,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   0,
+   0
+  ],
+  "pos": [
+   0,
+   0
+  ],
+  "note": "the whole painting with every object painted in: a stand-in to look at only, to be replaced by deck + separate sprites"
+ },
+ {
+  "name": "reactor_idle",
+  "file": "reactor_idle.png",
+  "frameW": 96,
+  "frameH": 96,
+  "frames": 20,
+  "fps": 30,
+  "loop": true,
+  "anchor": [
+   48,
+   48
+  ],
+  "pos": [
+   632,
+   324
+  ],
+  "baseLineY": 367,
+  "light": {
+   "color": "#55ecd2",
+   "radius": 40
+  }
+ },
+ {
+  "name": "reactor_charge",
+  "file": "reactor_charge.png",
+  "frameW": 96,
+  "frameH": 96,
+  "frames": 24,
+  "fps": 30,
+  "loop": false,
+  "anchor": [
+   48,
+   48
+  ],
+  "pos": [
+   632,
+   324
+  ],
+  "baseLineY": 367,
+  "light": {
+   "color": "#ff9040",
+   "radius": 92
+  }
+ },
+ {
+  "name": "reactor_overtime",
+  "file": "reactor_overtime.png",
+  "frameW": 96,
+  "frameH": 96,
+  "frames": 20,
+  "fps": 30,
+  "loop": true,
+  "anchor": [
+   48,
+   48
+  ],
+  "pos": [
+   632,
+   324
+  ],
+  "baseLineY": 367,
+  "light": {
+   "color": "#ff9040",
+   "radius": 92
+  }
+ },
+ {
+  "name": "reactor_beam_up",
+  "file": "reactor_beam_up.png",
+  "frameW": 64,
+  "frameH": 117,
+  "frames": 24,
+  "fps": 30,
+  "loop": true,
+  "anchor": [
+   32,
+   93
+  ],
+  "pos": [
+   632,
+   324
+  ],
+  "baseLineY": 324,
+  "light": {
+   "color": "#ff9040",
+   "radius": 92
+  },
+  "note": "the column is cut at the top of the strip: repeat its top rows upward to leave the screen. One layer only for now, no back and front halves"
+ }
+]

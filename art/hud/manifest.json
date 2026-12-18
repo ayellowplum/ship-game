@@ -1,0 +1,100 @@
+[
+ {
+  "name": "health_you_frame",
+  "file": "health_you_frame.png",
+  "frameW": 146,
+  "frameH": 38,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "health_you_fill",
+  "file": "health_you_fill.png",
+  "frameW": 146,
+  "frameH": 38,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   0,
+   0
+  ],
+  "fillRect": [
+   39,
+   13,
+   95,
+   7
+  ],
+  "emptiesToward": "left"
+ },
+ {
+  "name": "health_foe_frame",
+  "file": "health_foe_frame.png",
+  "frameW": 146,
+  "frameH": 38,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   146,
+   0
+  ]
+ },
+ {
+  "name": "health_foe_fill",
+  "file": "health_foe_fill.png",
+  "frameW": 146,
+  "frameH": 38,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   146,
+   0
+  ],
+  "fillRect": [
+   12,
+   13,
+   95,
+   7
+  ],
+  "emptiesToward": "right"
+ },
+ {
+  "name": "clock_frame",
+  "file": "clock_frame.png",
+  "frameW": 64,
+  "frameH": 34,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   32,
+   0
+  ]
+ },
+ {
+  "name": "clock_tug",
+  "file": "clock_tug.png",
+  "frameW": 15,
+  "frameH": 8,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   1,
+   1
+  ],
+  "track": {
+   "y": 9,
+   "xStart": 10,
+   "xEnd": 36,
+   "note": "x of the tug inside clock_frame: xStart at time 0, xEnd when the clock runs out"
+  }
+ }
+]
