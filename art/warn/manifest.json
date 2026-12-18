@@ -1,0 +1,71 @@
+[
+ {
+  "name": "laser_warn",
+  "file": "laser_warn.png",
+  "frameW": 16,
+  "frameH": 9,
+  "frames": 12,
+  "fps": 20,
+  "loop": false,
+  "anchor": [
+   0,
+   4
+  ],
+  "note": "tile: repeat every 16 px along the line, rotate to its angle. 12 frames = 0.6 s. For a pattern show all its lines at once; for 0.8 s hold the first frame longer"
+ },
+ {
+  "name": "laser_beam",
+  "file": "laser_beam.png",
+  "frameW": 16,
+  "frameH": 26,
+  "frames": 12,
+  "fps": 20,
+  "loop": false,
+  "anchor": [
+   0,
+   13
+  ],
+  "note": "tile, same use. Frames 0-1 impact (darken the world behind for these 2 frames), 2-7 beam (0.4 s at 15 fps, or loop them for the overtime sweep), 8-11 shut"
+ },
+ {
+  "name": "laser_scorch",
+  "file": "laser_scorch.png",
+  "frameW": 16,
+  "frameH": 7,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   0,
+   3
+  ],
+  "note": "tile left on the deck after the beam"
+ },
+ {
+  "name": "missile_warn",
+  "file": "missile_warn.png",
+  "frameW": 176,
+  "frameH": 176,
+  "frames": 32,
+  "fps": 30,
+  "loop": false,
+  "anchor": [
+   88,
+   88
+  ],
+  "note": "zone radius 40. Frames 0-29 = 1.0 s (the missile flies in from frame 9 and lands on frame 29), 30-31 impact; then the explosion (art/fx/boom.py at 2x) and missile_scorch"
+ },
+ {
+  "name": "missile_scorch",
+  "file": "missile_scorch.png",
+  "frameW": 176,
+  "frameH": 176,
+  "frames": 1,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   88,
+   88
+  ]
+ }
+]

@@ -96,5 +96,19 @@
    "xEnd": 36,
    "note": "x of the tug inside clock_frame: xStart at time 0, xEnd when the clock runs out"
   }
+ },
+ {
+  "name": "stage_bulb",
+  "file": "stage_bulb.png",
+  "frameW": 26,
+  "frameH": 26,
+  "frames": 22,
+  "fps": 0,
+  "loop": false,
+  "anchor": [
+   13,
+   0
+  ],
+  "note": "the whole timer, top centre. Frames 0-8: quiet, fill level = elapsed / 20 s. Frame 9: white flash (2 game frames) when attacks begin. Frames 10-18: arena attacks, level = (elapsed - 20) / 25 s. Frame 19: white flash when overtime begins. Frames 20-21: overtime, alternate about 3 times a second."
  }
 ]
